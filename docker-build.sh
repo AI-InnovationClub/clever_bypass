@@ -1,10 +1,10 @@
 #!/bin/bash
 
-ctf_name=web-serialization_city
+ctf_name=web-not_easy_by_pass
 
 registry_url=harbor.elsworld.cn:8443
 image_name=${registry_url}/ctf/${ctf_name}
-image_version=level1-1.0
+image_version=1.0
 
 docker_name=ctf-${ctf_name}
 docker_port=30000
