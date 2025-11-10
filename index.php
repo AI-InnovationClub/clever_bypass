@@ -1,6 +1,7 @@
 <?php
 error_reporting(0);
-function base32_decode($input) {
+function base32_decode($input)
+{
     $alphabet = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ234567';
     $output = '';
     $v = 0;
@@ -45,9 +46,9 @@ if (isset($_GET['a']) && isset($_GET['b'])) {
     $b = $_GET['b'];
     if ($a != $b) {
         if (md5($a) === md5($b)) {
-            echo"Very good, you're just one step away.";
+            echo "Very good, you're just one step away.";
             if (isset($_POST['cmd'])) {
-                $cmd = base64_encode($_POST['cmd']);
+                $cmd = $_POST['cmd'];
                 system($cmd);
             }
         }
@@ -56,25 +57,35 @@ if (isset($_GET['a']) && isset($_GET['b'])) {
 ?>
 <html>
 <style>
-  body {
-   background:url(./bj.png) no-repeat center center;
-   background-size:cover;
-   background-attachment:fixed;
-   background-color:#CCCCCC;
-   margin: 0;
-   padding: 20px; /* 添加内边距确保内容不被背景覆盖 */
-  }
-  .adaptive-image {
-    max-width: 100%;    /* 图片最大宽度为容器宽度 */
-    height: auto;       /* 高度自动保持比例 */
-    display: block;     /* 避免图片下方出现空隙 */
-    margin: 0 auto;    /* 水平居中 */
-    border-radius: 8px; /* 可选：添加圆角美观 */
-    box-shadow: 0 2px 10px rgba(0,0,0,0.1); /* 可选：添加轻微阴影 */
-  }
+    body {
+        background: url(./bj.png) no-repeat center center;
+        background-size: cover;
+        background-attachment: fixed;
+        background-color: #CCCCCC;
+        margin: 0;
+        padding: 20px;
+        /* 添加内边距确保内容不被背景覆盖 */
+    }
+
+    .adaptive-image {
+        max-width: 100%;
+        /* 图片最大宽度为容器宽度 */
+        height: auto;
+        /* 高度自动保持比例 */
+        display: block;
+        /* 避免图片下方出现空隙 */
+        margin: 0 auto;
+        /* 水平居中 */
+        border-radius: 8px;
+        /* 可选：添加圆角美观 */
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        /* 可选：添加轻微阴影 */
+    }
 </style>
+
 <body>
-  <!-- 新增：显示同目录下的 noflag.png 图片并自动适配大小 -->
-  <img src="noflag.png" alt="No Flag Image" class="adaptive-image">
+    <!-- 新增：显示同目录下的 noflag.png 图片并自动适配大小 -->
+    <img src="noflag.png" alt="No Flag Image" class="adaptive-image">
 </body>
+
 </html>
