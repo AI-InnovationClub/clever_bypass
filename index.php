@@ -85,7 +85,7 @@ if (isset($_GET['a']) && isset($_GET['b'])) {
 
 <body>
     <!-- 新增：显示同目录下的 noflag.png 图片并自动适配大小 -->
-    <img src="noflag.png" alt="No Flag Image" class="adaptive-image">
+    <img src="noflag.jpg" alt="No Flag Image" class="adaptive-image">
 </body>
 
 </html>
